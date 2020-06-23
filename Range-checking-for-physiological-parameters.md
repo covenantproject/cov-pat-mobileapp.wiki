@@ -7,22 +7,31 @@ NOTE: Values outside the "Allow" range but are still within the "Allow with conf
 
 ### Heart rate/pulse rate
 Allow: 30 to 250/minute
+
 Allow with confirmation: 0 to 500/minute
 
 ### Temperature
 Celsius: 
+
 Allow: 30 to 45 
+
 Allow with confirmation: 12 to 48 
 
 Fahrenheit:
+
 Allow: 86 to 113
+
 Allow with confirmation: 53 to 118
 
 ### Respiratory rate:
+
 Allow: 6 to 30/minute
+
 Allow with confirmation: 0 to 60/minute
 
 ### Oxygen saturation:
+
 Allow: 60 to 100
+
 Allow with confirmation: 40 to 100
 
